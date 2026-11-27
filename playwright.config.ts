@@ -81,7 +81,7 @@ export default defineConfig<SerenityFixtures, SerenityWorkerFixtures>({
             },
         },
         {
-            name: 'desktop-chromium',
+            name: 'web-chromium',
             use: {
                 ...devices['Desktop Chrome'],
                 viewport: { width: 1440, height: 900 },

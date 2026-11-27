@@ -75,9 +75,9 @@ lo hace CI.
 
 | Comando | Qué hace |
 |---|---|
-| `npm test` | toda la suite, en `mobile-chromium` y `desktop-chromium` |
+| `npm test` | toda la suite, en `mobile-chromium` y `web-chromium` |
 | `npm run test:smoke` | solo `@smoke` |
-| `npm run test:mobile` / `test:desktop` | un breakpoint a la vez |
+| `npm run test:mobile` / `test:web` | un breakpoint a la vez |
 | `npm run report` | abre el reporte HTML de la última corrida |
 | `npm run ids:sync` | regenera los ids desde el contrato de la app |
 | `npm run ids:check` | falla si los ids quedaron viejos (corre en CI) |
@@ -119,7 +119,7 @@ Los mismos escenarios corren en los dos breakpoints de la app:
 | Proyecto | Viewport | Qué cubre |
 |---|---|---|
 | `mobile-chromium` | 390 × 844 | bottom bar |
-| `desktop-chromium` | 1440 × 900 | rail lateral |
+| `web-chromium` | 1440 × 900 | rail lateral |
 
 Los identificadores son los mismos en los dos, así que no hay un solo
 escenario duplicado.
