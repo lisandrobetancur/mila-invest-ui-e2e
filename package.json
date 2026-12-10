@@ -11,6 +11,8 @@
     "test:smoke": "playwright test --grep @smoke",
     "test:mobile": "playwright test --project=mobile-chromium",
     "test:desktop": "playwright test --project=desktop-chromium",
+    "recorrido:web": "tsx scripts/recorrido.ts web",
+    "recorrido:mobile": "tsx scripts/recorrido.ts mobile",
     "ids:sync": "tsx scripts/sync-ids.ts",
     "ids:check": "tsx scripts/sync-ids.ts --check",
     "report": "html-reporter serve --dir ./reports/serenity-js --host 127.0.0.1 --open",
